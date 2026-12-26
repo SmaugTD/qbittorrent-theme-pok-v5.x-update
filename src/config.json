@@ -1,0 +1,30 @@
+{
+    "colors": {
+        "Palette.Highlight": "#C5E0F7",
+        "Palette.HighlightedText": "#000000",
+
+        "TransferList.Downloading": "#005A9E",
+        "TransferList.ForcedDownloading": "#003E8A",
+        "TransferList.StalledDownloading": "#3D5A73",
+        "TransferList.DownloadingMetadata": "#006070",
+        "TransferList.ForcedDownloadingMetadata": "#006070",
+
+        "TransferList.Uploading": "#006400",
+        "TransferList.ForcedUploading": "#004D00",
+        "TransferList.StalledUploading": "#3F6145",
+
+        "TransferList.QueuedDownloading": "#7A4B00",
+        "TransferList.QueuedUploading": "#7A4B00",
+
+        "TransferList.CheckingDownloading": "#6B3FA0",
+        "TransferList.CheckingUploading": "#6B3FA0",
+        "TransferList.CheckingResumeData": "#6B3FA0",
+        "TransferList.Moving": "#6B3FA0",
+
+        "TransferList.StoppedDownloading": "#555555",
+        "TransferList.StoppedUploading": "#4F4A7A",
+
+        "TransferList.MissingFiles": "#A03000",
+        "TransferList.Error": "#B00020"
+    }
+}
