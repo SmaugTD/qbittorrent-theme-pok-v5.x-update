@@ -10,4 +10,4 @@ forced the black text/light blue selection color program-wide so the system them
 ### To-Do
 Theme has no icons for stalled, stopped or checking (stalledDL.svg, stalledUP.svg, stopped.svg, force-recheck.svg) so those use default icons.
 ### Installing
-Qbittorrent 5.x can load themes unpacked by pointing to the ./src/config.json, so you  make your own edits without needing to pack it into a theme file with [RccExtended.](https://github.com/zedxxx/rccextended)
+Qbittorrent 5.x can load themes unpacked by pointing to the ./src/config.json, so you can make your own edits without needing to pack it into a theme file with [RccExtended.](https://github.com/zedxxx/rccextended)
