@@ -11,5 +11,5 @@ Unofficial update to theme pok by superpok based on the theme s98-2-bw by red22_
 * assigned colors to "colored torrent states" optional setting
 ### To-Do
 Theme has no icons for stalled, stopped or checking (stalledDL.svg, stalledUP.svg, stopped.svg, force-recheck.svg) so those use default icons.
-### Installing
+### Editing
 Qbittorrent 5.x can load themes unpacked by pointing to the ./src/config.json, so you can make your own edits without needing to pack it into a theme file with [RccExtended.](https://github.com/zedxxx/rccextended)
