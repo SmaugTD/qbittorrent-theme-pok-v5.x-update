@@ -4,6 +4,7 @@ Unofficial update to theme pok by superpok based on the theme s98-2-bw by red22_
 
 [Original theme](https://www.deviantart.com/superpok/art/qbittorrent-theme-pok-976904221)
 ### Changes
+* gray mouseover and active selection theme variant (tad more readable than the light blue, mouseover uses lighter gray)
 * added selection color to progress bar row (otherwise draws a thin box in Windows with the system accent color)  
 * turned on keyboard focus frame allColumnsShowFocus property (to get the progress bar selection to not have an inconsistent dotted border)  
 * forced the black text/light blue selection color program-wide so the system theme colors wouldn't overwrite it

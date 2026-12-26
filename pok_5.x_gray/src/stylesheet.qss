@@ -1,0 +1,59 @@
+
+/* QProgressBar -----------------------------------------------------------
+https://doc.qt.io/qt-5/stylesheet-examples.html#customizing-qprogressba
+--------------------------------------------------------------------------- */
+QProgressBar {
+  /*margin: 3px 0 0;*/
+  /*background: #303030;*/
+  color: #000000;
+  
+  margin-top: 2px;
+  margin-bottom: 1px;
+  margin-left: 2px;
+  margin-right: 2px;
+
+  text-align: center;
+  font: bold;
+}
+
+QProgressBar::chunk {
+  background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #ABD678, stop:0.1 #ABD678, stop: 0.9 #ABD678, stop:1 #ABD678);
+  /*border : 1px solid #111111;*/
+}
+
+QProgressBar:disabled {
+
+  /*background-color: #00589B;*/
+  /*color: #B3B1AD;*/
+}
+
+QProgressBar::chunk:disabled {
+  background-color: #7E9958;
+  /*border : 1px solid #F07178 ;*/
+  /*margin: 1px ;*/
+}
+
+/* Gray rows (added for qBittorrent 5.x) ----------------------------------
+Giving ::item a background replaces the blue rows Windows draws itself.
+#D9D9D9 is the gray Windows uses for a selected row in an unfocused window.
+The :selected rule must stay below :hover so it wins when both apply.
+--------------------------------------------------------------------------- */
+QTreeView, QListView {
+  selection-background-color: #D9D9D9;
+  /* no dotted focus frame on a single cell */
+  outline: 0;
+}
+
+QTreeView::item:hover, QListView::item:hover {
+  background: #EBEBEB;
+}
+
+QTreeView::item:selected, QListView::item:selected {
+  background: #D9D9D9;
+}
+
+/* No dotted focus frame around the whole row. Qt draws that one without
+consulting the stylesheet, so "outline" can't remove it. */
+TransferListWidget, PeerListWidget {
+  qproperty-allColumnsShowFocus: false;
+}
