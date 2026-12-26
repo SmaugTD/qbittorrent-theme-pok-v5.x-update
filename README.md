@@ -1,4 +1,5 @@
 ## qbittorrent theme pok v5.x update
+<img width="1213" height="762" alt="pok5" src="https://github.com/user-attachments/assets/6aa6bda6-ec1d-45b4-b948-5a5fcc6e2b7c" />
 Unofficial update to theme pok by superpok based on the theme s98-2-bw by red22_usr
 
 [Original theme](https://www.deviantart.com/superpok/art/qbittorrent-theme-pok-976904221)
