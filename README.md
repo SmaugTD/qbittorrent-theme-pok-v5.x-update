@@ -8,6 +8,7 @@ Unofficial update to theme pok by superpok based on the theme s98-2-bw by red22_
 * added selection color to progress bar row (otherwise draws a thin box in Windows with the system accent color)  
 * turned on keyboard focus frame allColumnsShowFocus property (to get the progress bar selection to not have an inconsistent dotted border)  
 * forced the black text/light blue selection color program-wide so the system theme colors wouldn't overwrite it
+* assigned colors to "colored torrent states" optional setting
 ### To-Do
 Theme has no icons for stalled, stopped or checking (stalledDL.svg, stalledUP.svg, stopped.svg, force-recheck.svg) so those use default icons.
 ### Installing
